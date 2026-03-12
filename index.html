@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PrintMaster Pro | Tech Support</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      /* Custom blue to match the image UI */
+      .brand-blue {
+        color: #1e3a5f;
+      }
+      .bg-brand-blue {
+        background-color: #1e3a5f;
+      }
+      .bg-light-blue {
+        background-color: #f0f7ff;
+      }
+    </style>
+  </head>
+  <body class="font-sans text-gray-800 bg-white sm:px-24">
+    <header class="bg-white sticky top-0 z-50 border-b border-gray-100">
+      <nav
+        class="container mx-auto px-6 py-4 flex items-center justify-between"
+      >
+        <div class="flex items-center gap-2">
+          <svg
+            class="w-10 h-10 brand-blue"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+          >
+            <path
+              d="M19 8H5c-1.66 0-3 1.34-3 3v6h4v4h12v-4h4v-6c0-1.66-1.34-3-3-3zm-3 11H8v-5h8v5zm3-7c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-1-9H6v4h12V3z"
+            />
+          </svg>
+          <div class="leading-none">
+            <span class="block text-xl font-black brand-blue uppercase italic"
+              >PrintMaster</span
+            >
+            <span
+              class="text-xs font-bold tracking-widest text-gray-400 uppercase"
+              >Solutions</span
+            >
+          </div>
+        </div>
+
+        <div class="hidden md:flex items-center gap-6">
+          <a
+            href="#home"
+            class="text-xs font-bold text-gray-600 hover:brand-blue transition"
+            >HOME</a
+          >
+          <a
+            href="#setup"
+            class="text-xs font-bold text-gray-600 hover:brand-blue transition"
+            >SETUP GUIDE</a
+          >
+          <a
+            href="#offline"
+            class="text-xs font-bold text-gray-600 hover:brand-blue transition"
+            >FIX OFFLINE ISSUES</a
+          >
+          <a
+            href="#wifi"
+            class="text-xs font-bold text-gray-600 hover:brand-blue transition"
+            >WIFI SETUP</a
+          >
+          <a
+            href="#contact"
+            class="bg-brand-blue text-white px-6 py-2 rounded-full text-xs font-bold hover:opacity-90 transition"
+            >START CHAT</a
+          >
+        </div>
+
+        <div class="md:hidden">
+          <button id="mobile-menu-button" class="brand-blue focus:outline-none">
+            <svg
+              class="w-8 h-8"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16m-7 6h7"
+              ></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white border-b border-gray-100 absolute w-full left-0 shadow-lg"
+      >
+        <div class="flex flex-col p-6 space-y-4">
+          <a
+            href="#home"
+            class="text-sm font-bold text-gray-600 border-b border-gray-50 pb-2"
+            >HOME</a
+          >
+          <a
+            href="#setup"
+            class="text-sm font-bold text-gray-600 border-b border-gray-50 pb-2"
+            >SETUP GUIDE</a
+          >
+          <a
+            href="#offline"
+            class="text-sm font-bold text-gray-600 border-b border-gray-50 pb-2"
+            >FIX OFFLINE ISSUES</a
+          >
+          <a
+            href="#wifi"
+            class="text-sm font-bold text-gray-600 border-b border-gray-50 pb-2"
+            >WIFI SETUP</a
+          >
+          <a
+            href="#contact"
+            class="bg-brand-blue text-white text-center py-3 rounded-lg text-sm font-bold"
+            >START CHAT</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-12 space-y-24">
+      <section id="setup" class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="bg-light-blue rounded-lg p-8 flex justify-center">
+          <img
+            src="https://img.freepik.com/free-vector/printer-concept-illustration_114360-2640.jpg"
+            alt="Setup Illustration"
+            class="max-w-xs md:max-w-sm rounded-lg mix-blend-multiply"
+          />
+        </div>
+        <div class="space-y-6">
+          <h1 class="text-4xl font-black brand-blue uppercase leading-tight">
+            HOW TO PROCEED WITH PRINTER SETUP
+          </h1>
+          <p class="text-gray-500">
+            If you are new to setting up a printer, here are simple steps that
+            can guide you through the process.
+          </p>
+          <ul
+            class="list-disc list-outside ml-5 space-y-3 text-gray-600 font-medium"
+          >
+            <li>
+              Remove the printer from its packaging and connect it to a power
+              source.
+            </li>
+            <li>Install the ink cartridges carefully.</li>
+            <li>
+              Load paper into the input tray (make sure it matches your printer
+              model).
+            </li>
+            <li>Set preferences such as time, language, and country.</li>
+            <li>
+              Download the official printer software or app provided by the
+              manufacturer.
+            </li>
+            <li>Print a test page to confirm everything is ready.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="wifi" class="grid md:grid-cols-2 gap-12 items-center">
+        <div
+          class="bg-light-blue rounded-lg p-8 flex justify-center md:order-last"
+        >
+          <img
+            src="https://img.freepik.com/free-vector/wireless-technology-concept-illustration_114360-1554.jpg"
+            alt="WiFi Illustration"
+            class="max-w-xs md:max-w-sm rounded-lg mix-blend-multiply"
+          />
+        </div>
+        <div class="space-y-6">
+          <h2 class="text-4xl font-black brand-blue uppercase leading-tight">
+            HOW TO CONNECT PRINTER TO WI-FI
+          </h2>
+          <ul
+            class="list-disc list-outside ml-5 space-y-3 text-gray-600 font-medium"
+          >
+            <li>Turn on your printer and ensure Wi-Fi is enabled.</li>
+            <li>
+              On the printer control panel, open the
+              <span class="brand-blue font-bold">Network</span> or
+              <span class="brand-blue font-bold">Wireless Settings</span> menu.
+            </li>
+            <li>Select your Wi-Fi network from the list.</li>
+            <li>Enter your Wi-Fi password carefully.</li>
+            <li>
+              Confirm the connection and wait until the printer shows
+              "Connected."
+            </li>
+            <li>
+              On your computer, add the printer through
+              <span class="brand-blue font-bold"
+                >Settings > Devices > Printers & Scanners</span
+              >.
+            </li>
+          </ul>
+          <p
+            class="text-sm italic text-gray-500 border-l-4 border-brand-blue pl-4"
+          >
+            Always make sure to check if your printer is working or not. If not,
+            you may require professional assistance.
+          </p>
+        </div>
+      </section>
+
+      <section id="offline" class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="bg-gray-50 rounded-lg p-8 flex justify-center">
+          <img
+            src="https://img.freepik.com/free-vector/computer-troubleshooting-concept-illustration_114360-7616.jpg"
+            alt="Offline Support"
+            class="max-w-xs md:max-w-sm rounded-lg mix-blend-multiply"
+          />
+        </div>
+        <div class="space-y-6">
+          <h2 class="text-4xl font-black brand-blue uppercase leading-tight">
+            HOW TO RESOLVE PRINTER OFFLINE STATUS
+          </h2>
+          <p class="text-gray-500 font-medium">
+            Sometimes a printer may show as "offline." This is common and can
+            often be resolved by:
+          </p>
+          <ul class="list-disc list-outside ml-5 space-y-3 text-gray-600">
+            <li>
+              Confirm the cable connections and ensure the USB or network cable
+              is properly inserted.
+            </li>
+            <li>Try setting the printer to "online" mode manually.</li>
+            <li>Clear any pending print jobs in the queue.</li>
+            <li>
+              Ensure your printer has the latest
+              <span class="font-bold">official software or drivers</span>.
+            </li>
+            <li>Check for any paper jam by inspecting the input tray.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="container mx-auto px-6 py-20">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="text-center p-8 bg-white border border-gray-100 rounded-3xl hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-blue-50 text-brand-blue rounded-2xl flex items-center justify-center mx-auto mb-6"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="w-8 h-8"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-black brand-blue uppercase mb-3">
+              Super Fast Setup
+            </h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Get your printer ready in just a few minutes with our high-end,
+              step-by-step interactive guides.
+            </p>
+          </div>
+
+          <div
+            class="text-center p-8 bg-white border border-gray-100 rounded-3xl hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-blue-50 text-brand-blue rounded-2xl flex items-center justify-center mx-auto mb-6"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="w-8 h-8"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.83-5.83m0 0a2.978 2.978 0 0 1-4.074-4.074m4.074 4.074-5.83 5.83m9.904-9.904a2.793 2.793 0 1 1 3.95 3.95l-4.21 4.21m-12.152 5.109a2.783 2.783 0 0 1-3.112-3.112l1.677-1.677a2.783 2.783 0 0 1 3.112 3.112l-1.677 1.677Zm11.139-11.139a2.783 2.783 0 0 1-3.112-3.112l1.677-1.677a2.783 2.783 0 0 1 3.112 3.112l-1.677 1.677Z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-black brand-blue uppercase mb-3">
+              Expert Troubleshooting
+            </h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Reliable solutions for common and advanced printer issues, from
+              paper jams to firmware errors.
+            </p>
+          </div>
+
+          <div
+            class="text-center p-8 bg-white border border-gray-100 rounded-3xl hover:shadow-xl transition-shadow duration-300"
+          >
+            <div
+              class="w-16 h-16 bg-blue-50 text-brand-blue rounded-2xl flex items-center justify-center mx-auto mb-6"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="currentColor"
+                class="w-8 h-8"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+                />
+              </svg>
+            </div>
+            <h3 class="text-xl font-black brand-blue uppercase mb-3">
+              Driver & Software
+            </h3>
+            <p class="text-gray-500 text-sm leading-relaxed">
+              Easy access to the latest verified drivers and tools for seamless,
+              high-quality printing results.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="pt-12">
+        <div
+          class="max-w-4xl mx-auto bg-brand-blue rounded-2xl overflow-hidden shadow-2xl flex flex-col md:flex-row"
+        >
+          <div class="p-10 md:w-1/2 text-white flex flex-col justify-center">
+            <h3 class="text-3xl font-black uppercase mb-4 leading-tight">
+              Submit Your Support Request
+            </h3>
+            <p class="text-blue-100 opacity-80 mb-6">
+              Can't figure it out? Send us your details and a technician will
+              call you back within minutes.
+            </p>
+            <div class="space-y-4 text-sm font-bold">
+              <div class="flex items-center gap-3">
+                <span>✓</span> Professional Troubleshooting
+              </div>
+              <div class="flex items-center gap-3">
+                <span>✓</span> Remote Driver Installation
+              </div>
+            </div>
+          </div>
+          <div class="p-10 md:w-1/2 bg-white">
+            <form onsubmit="handleSubmit(event)" class="space-y-4">
+              <input
+                type="text"
+                placeholder="Full Name"
+                required
+                class="w-full p-3 bg-gray-100 border-none rounded-lg focus:ring-2 focus:ring-brand-blue transition"
+              />
+              <input
+                type="email"
+                placeholder="Email Address"
+                required
+                class="w-full p-3 bg-gray-100 border-none rounded-lg focus:ring-2 focus:ring-brand-blue transition"
+              />
+              <textarea
+                placeholder="Tell us about your issue..."
+                rows="4"
+                required
+                class="w-full p-3 bg-gray-100 border-none rounded-lg focus:ring-2 focus:ring-brand-blue transition"
+              ></textarea>
+              <button
+                type="submit"
+                class="w-full bg-brand-blue text-white font-black py-4 rounded-lg shadow-lg hover:bg-black transition"
+              >
+                SUBMIT REQUEST
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-gray-50 py-12 mt-24">
+      <div
+        class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8"
+      >
+        <p class="text-gray-400 text-sm font-medium">
+          © 2026 PrintMaster Solutions. Independent Support Provider.
+        </p>
+        <div class="flex gap-6">
+          <a href="#" class="text-xs font-bold text-gray-500 hover:brand-blue"
+            >PRIVACY POLICY</a
+          >
+          <a href="#" class="text-xs font-bold text-gray-500 hover:brand-blue"
+            >TERMS & CONDITIONS</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <div
+      id="thankYouModal"
+      class="hidden fixed inset-0 z-[100] flex items-center justify-center bg-brand-blue/90 backdrop-blur-md p-6"
+    >
+      <div class="bg-white rounded-2xl p-10 max-w-sm w-full text-center">
+        <div class="text-5xl mb-4">🚀</div>
+        <h2 class="text-2xl font-black brand-blue mb-2">THANK YOU!</h2>
+        <p class="text-gray-500 mb-8">
+          Our printer specialist has received your request and is reviewing it
+          now.
+        </p>
+        <button
+          onclick="closeModal()"
+          class="w-full bg-brand-blue text-white py-3 rounded-lg font-bold hover:bg-black transition"
+        >
+          BACK TO HOME
+        </button>
+      </div>
+    </div>
+
+    <script>
+      function handleSubmit(e) {
+        e.preventDefault();
+        document.getElementById("thankYouModal").classList.remove("hidden");
+        e.target.reset();
+      }
+      function closeModal() {
+        document.getElementById("thankYouModal").classList.add("hidden");
+      }
+    </script>
+
+    
+<script>
+    const btn = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+    });
+
+    // Close menu when a link is clicked
+    document.querySelectorAll('#mobile-menu a').forEach(link => {
+        link.addEventListener('click', () => {
+            menu.classList.add('hidden');
+        });
+    });
+</script>
+  </body>
+</html>
